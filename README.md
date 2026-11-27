@@ -45,7 +45,4 @@ Follow a scraping session live - progress, leads found, emails verified, sites s
 
 ![Automation](screenshots/automation.png)
 
-### Settings
-Tune the scraping engine, email discovery, protection and license in one place.
 
-![Settings](screenshots/settings.png)
